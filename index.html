@@ -1,156 +1,131 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yukziii Store</title>
+<title>YUKZIII PACK VALORANT</title>
 
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: Arial, sans-serif;
-}
-
 body {
-  background: #0f0f1a;
-  color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f1a, #1a1a40);
+    color: white;
+    text-align: center;
 }
 
-header {
-  padding: 20px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: #141428;
+h1 {
+    padding: 30px;
+    font-size: 40px;
+    letter-spacing: 2px;
 }
 
-header h1 {
-  color: #00ffcc;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 20px;
-}
-
-.hero {
-  text-align: center;
-  padding: 80px 20px;
-  background: linear-gradient(135deg, #1a1a40, #0f0f1a);
-}
-
-.hero h2 {
-  font-size: 40px;
-  margin-bottom: 20px;
-}
-
-.hero p {
-  opacity: 0.8;
-  margin-bottom: 30px;
-}
-
-.btn {
-  padding: 15px 30px;
-  background: #00ffcc;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 16px;
-}
-
-.products {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-  padding: 60px 20px;
-  flex-wrap: wrap;
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
 }
 
 .card {
-  background: #1c1c35;
-  padding: 20px;
-  border-radius: 15px;
-  width: 280px;
-  text-align: center;
-  transition: 0.3s;
+    background: #1c1c35;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
 }
 
 .card:hover {
-  transform: translateY(-10px);
+    transform: scale(1.05);
 }
 
 .card img {
-  width: 100%;
-  border-radius: 10px;
-}
-
-.card h3 {
-  margin: 15px 0;
+    width: 100%;
+    border-radius: 10px;
 }
 
 .price {
-  color: #00ffcc;
-  font-size: 20px;
-  margin: 10px 0;
+    font-size: 22px;
+    margin: 15px 0;
+    color: #00ffcc;
 }
 
-footer {
-  text-align: center;
-  padding: 20px;
-  background: #141428;
-  margin-top: 40px;
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #00ffcc;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #00ccaa;
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <h1>Yukziii Store</h1>
-  <nav>
-    <a href="#">Accueil</a>
-    <a href="#">Produits</a>
-    <a href="#">Contact</a>
-  </nav>
-</header>
+<h1>🔥 YUKZIII PACK VALORANT 🔥</h1>
 
-<section class="hero">
-  <h2>Comptes Premium Exclusifs 🚀</h2>
-  <p>Obtiens les meilleurs comptes disponibles au meilleur prix.</p>
-  <button class="btn">Voir les produits</button>
-</section>
+<div class="container">
 
-<section class="products">
+<div class="card">
+<img src="pack20.jpg">
+<div class="price">20€</div>
+<a href="https://paypal.me/yukziishop/20" target="_blank">
+<button>Payer</button>
+</a>
+</div>
 
-  <div class="card">
-    <img src="https://picsum.photos/300/200?1">
-    <h3>Compte Premium 1</h3>
-    <p class="price">50€</p>
-    <button class="btn">Acheter</button>
-  </div>
+<div class="card">
+<img src="pack10.jpg">
+<div class="price">10€</div>
+<a href="https://paypal.me/yukziishop/10" target="_blank">
+<button>Payer</button>
+</a>
+</div>
 
-  <div class="card">
-    <img src="https://picsum.photos/300/200?2">
-    <h3>Compte Premium 2</h3>
-    <p class="price">80€</p>
-    <button class="btn">Acheter</button>
-  </div>
+<div class="card">
+<img src="pack7.jpg">
+<div class="price">7€</div>
+<a href="https://paypal.me/yukziishop/7" target="_blank">
+<button>Payer</button>
+</a>
+</div>
 
-  <div class="card">
-    <img src="https://picsum.photos/300/200?3">
-    <h3>Compte Premium 3</h3>
-    <p class="price">120€</p>
-    <button class="btn">Acheter</button>
-  </div>
+<div class="card">
+<img src="pack5.jpg">
+<div class="price">5€</div>
+<a href="https://paypal.me/yukziishop/5" target="_blank">
+<button>Payer</button>
+</a>
+</div>
 
-</section>
+<div class="card">
+<img src="pack3.jpg">
+<div class="price">3€</div>
+<a href="https://paypal.me/yukziishop/3" target="_blank">
+<button>Payer</button>
+</a>
+</div>
 
-<footer>
-  © 2026 Yukziii Store - Tous droits réservés
-</footer>
+<div class="card">
+<img src="pack1_50.jpg">
+<div class="price">1.50€</div>
+<a href="https://paypal.me/yukziishop/1.5" target="_blank">
+<button>Payer</button>
+</a>
+</div>
+
+<div class="card">
+<img src="pack0_50.jpg">
+<div class="price">0.50€</div>
+<a href="https://paypal.me/yukziishop/0.5" target="_blank">
+<button>Payer</button>
+</a>
+</div>
+
+</div>
 
 </body>
 </html>
